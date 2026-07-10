@@ -1,0 +1,7 @@
+skyfield
+matplotlib
+numpy
+geopy
+timezonefinder
+Pillow
+pandas
