@@ -7,6 +7,5 @@ __pycache__/
 .DS_Store
 Thumbs.db
 temp_starmap.png
-Poster_*.png
 *.bsp
 hip_main.dat
